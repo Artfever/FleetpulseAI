@@ -38,6 +38,16 @@ artifacts/*
 !artifacts/development/
 artifacts/development/*
 !artifacts/development/.gitkeep
+!artifacts/development/random_forest_validation.json
+!artifacts/development/random_forest_metrics.json
+!artifacts/development/random_forest_model.joblib
+!artifacts/development/xgboost_validation.json
+!artifacts/development/xgboost_metrics.json
+!artifacts/development/xgboost_model.joblib
+!artifacts/development/mlp/
+artifacts/development/mlp/*
+!artifacts/development/mlp/mlp_training_manifest.json
+!artifacts/development/mlp/mlp_best_state.pt
 !artifacts/final/
 artifacts/final/*
 !artifacts/final/.gitkeep
