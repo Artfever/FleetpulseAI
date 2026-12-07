@@ -4,14 +4,14 @@ Updated 20 November 2026. This inventory distinguishes development candidates fr
 
 ## Development candidates
 
-The current shared predictor accepts these saved candidate formats. The files below are present in this workspace and Git-ignored; a fresh clone must reproduce/provision them before the app can use them.
+The current shared predictor accepts these saved candidate formats. The Decision Tree development bundle remains locally provisioned; this change publishes the Random Forest, XGBoost and Dense MLP candidate bundles and their compact validation metadata to `dev`. These development candidates remain separate from the P12 final bundles below and are not thereby included on `main`.
 
 | Model | Version | Manifest | Weights | Local status |
 | --- | --- | --- | --- | --- |
 | Decision Tree | `decision-tree-rul-v1` | `artifacts/development/decision_tree_validation.json` | `artifacts/development/decision_tree_model.joblib` | Present; P06 validation candidate |
-| Random Forest | `random-forest-rul-v1` | `artifacts/development/random_forest_validation.json` | `artifacts/development/random_forest_model.joblib` | Present; P08 validation candidate |
-| XGBoost | `xgboost-rul-v1` | `artifacts/development/xgboost_validation.json` | `artifacts/development/xgboost_model.joblib` | Present; P09 validation candidate |
-| Dense MLP | `dense-rul-mlp-v1` | `artifacts/development/mlp/mlp_training_manifest.json` | `artifacts/development/mlp/mlp_best_state.pt` | Present; P10 validation candidate |
+| Random Forest | `random-forest-rul-v1` | `artifacts/development/random_forest_validation.json` | `artifacts/development/random_forest_model.joblib` | P08 validation candidate; included in this dev-target change |
+| XGBoost | `xgboost-rul-v1` | `artifacts/development/xgboost_validation.json` | `artifacts/development/xgboost_model.joblib` | P09 validation candidate; included in this dev-target change |
+| Dense MLP | `dense-rul-mlp-v1` | `artifacts/development/mlp/mlp_training_manifest.json` | `artifacts/development/mlp/mlp_best_state.pt` | P10 validation candidate; included in this dev-target change |
 
 The P06 constant baseline is an evaluation comparator, not an entry in the runtime development-model registry. Its final full-training mean bundle is listed below.
 
